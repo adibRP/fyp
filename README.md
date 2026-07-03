@@ -1,5 +1,3 @@
-# fyp
-Simplified, comprehensive deployment checklist.
 ## 📋 Complete Simplified Deployment Guide## Step 1: Set Up MySQL on Aiven
 
    1. Sign up or log into Aiven.
